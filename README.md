@@ -41,6 +41,16 @@ My personal developer portfolio repository containing my learning roadmap, progr
 
 🌐 [Visit My Live Portfolio Website](https://justalivingcreature.github.io/developer-portfolio/)
 
+### 3. Quizora
+
+An interactive quiz web application where users can test their knowledge through a clean, browser-based interface. Built to practice frontend development and deploy a live project with GitHub Pages.
+
+**Technologies:** HTML, CSS, JavaScript, GitHub Pages
+
+🔗 [View Quizora Repository](https://github.com/JustALivingCreature/Quizora)
+
+🌐 [Try Quizora Live](https://justalivingcreature.github.io/Quizora/)
+
 ## Certifications and Coding Practice
 
 - 🏅 **HackerRank:** Python (Basic) Skill Certification.
